@@ -2782,8 +2782,9 @@ h6 {
 
 .footer-inner-block {
   border-top: 1px solid #ffffff4d;
-  justify-content: space-between;
-  align-items: stretch;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
   width: 100%;
   padding-top: 30px;
   display: flex;
